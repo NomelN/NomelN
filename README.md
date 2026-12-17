@@ -12,14 +12,14 @@
 
 ## 👨‍💻 À propos
 
-Développeur Full Stack basé en France, je conçois et développe des applications web et mobiles, avec une spécialisation en backend Python. Je travaille du cadrage du besoin métier jusqu'à la mise en production.
+Développeur Full Stack basé en région parisienne, je conçois et développe des applications web et mobiles, avec une spécialisation en backend Python. Je travaille du cadrage du besoin métier jusqu'à la mise en production.
 
 Au-delà du développement, je m'intéresse à la data et à l'intelligence artificielle, que j'explore pour améliorer la qualité et l'efficacité des solutions que je construis.
 
 - 🎓 Master en Informatique et Systèmes d'Information (Bac+5)
 - 💼 Plus de 2 ans d'expérience en développement logiciel
 - 🌍 Français (langue maternelle) · Anglais (technique)
-- 🟢 Disponible pour des missions freelance · ouvert aux opportunités CDI
+- 🟢 Ouvert aux opportunités 
 
 ---
 
@@ -64,4 +64,4 @@ Au-delà du développement, je m'intéresse à la data et à l'intelligence arti
 
 ---
 
-<p align="center"><b>Un projet, une mission ?</b> <a href="https://cal.com/mickael-nomel-engineer/echange-projet">Réservons 30 minutes pour en parler.</a></p>
+<p align="center"><b>Un projet, une mission ?</b> <a href="https://cal.com/mickael-nomel-engineer/echange-projet">Prenons contact pour en parler.</a></p>
